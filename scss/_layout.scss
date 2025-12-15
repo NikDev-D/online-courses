@@ -1,0 +1,38 @@
+@use "variables" as *;
+
+body {
+  font-family: "Lato", sans-serif;
+}
+.page {
+  max-width: 1920px;
+  margin: 0 auto;
+  font-family: $font-primary;
+  position: relative;
+  &__decor1 {
+    position: absolute;
+    right: 0;
+    top: 50px;
+    z-index: 0;
+  }
+
+  &__decor2 {
+    position: absolute;
+    left: 56px;
+    top: 687px;
+    z-index: 0;
+  }
+
+  &__decor3 {
+    position: absolute;
+    right: 72px;
+    top: 1104px;
+    z-index: 0;
+  }
+}
+
+.container {
+  max-width: 1230px;
+  margin: 0 auto;
+  // padding: 0 15px;
+  padding: 0 15px;
+}
